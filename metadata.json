@@ -1,0 +1,7 @@
+{
+  "name": "GeminiScanner Pro",
+  "description": "A professional-grade document scanner that uses AI to enhance images, perform OCR, and organize your documents into high-quality PDFs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
